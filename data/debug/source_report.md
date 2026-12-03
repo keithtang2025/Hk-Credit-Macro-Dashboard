@@ -1,24 +1,24 @@
 # Source report (written by the daily refresh)
 
 ## HKMA open API
-card_chargeoff: HKMA banking statistics; 4 obs, latest 2026-06 = 2.45
-loan_growth: HKMA banking statistics; 2 obs, latest 2026-09 = 8.409
-loan_growth_hk: HKMA banking statistics; 2 obs, latest 2026-09 = 7.14
-classified_loans: HKMA banking statistics; 4 obs, latest 2026-06 = 1.96
-loan_to_deposit: HKMA banking statistics; 14 obs, latest 2026-09 = 52.14
-card_chargeoff check: computed 2.45 vs published 2.45 for 2026-06
+card_chargeoff: HKMA banking statistics; 5 obs, latest 2026-09 = 2.35
+loan_growth: HKMA banking statistics; 2 obs, latest 2026-10 = 9.294
+loan_growth_hk: HKMA banking statistics; 2 obs, latest 2026-10 = 7.82
+classified_loans: HKMA banking statistics; 5 obs, latest 2026-09 = 1.865
+loan_to_deposit: HKMA banking statistics; 14 obs, latest 2026-10 = 52.02
+card_chargeoff check: computed 2.35 vs published 2.35 for 2026-09
 loan_growth: HKMA monthly statistical bulletin, banking tables (full history); 82 obs, latest 2026-09 = 8.409
 loan_growth_hk: HKMA monthly statistical bulletin, banking tables (full history); 82 obs, latest 2026-09 = 6.186
 classified_loans: HKMA monthly statistical bulletin, banking tables (full history); 44 obs, latest 2026-09 = 1.865
-card_chargeoff: HKMA monthly statistical bulletin, banking tables (full history); 98 obs, latest 2026-06 = 2.448
+card_chargeoff: HKMA monthly statistical bulletin, banking tables (full history); 99 obs, latest 2026-09 = 2.353
 mortgage_delinquency: HKMA residential mortgage survey; 118 obs, latest 2026-09 = 0.11
-hibor_1m: HKMA HIBOR fixings; 364 obs, latest 2026-10 = 2.709
-hibor_3m: HKMA HIBOR fixings; 364 obs, latest 2026-10 = 3.213
-base_rate: HKMA base rate; 413 obs, latest 2026-10 = 4.25
-aggregate_balance: HKMA daily interbank liquidity; 285 obs, latest 2026-12 = 54.11
+hibor_1m: HKMA HIBOR fixings; 365 obs, latest 2026-11 = 3.274
+hibor_3m: HKMA HIBOR fixings; 365 obs, latest 2026-11 = 3.5
+base_rate: HKMA base rate; 414 obs, latest 2026-11 = 4.25
+aggregate_balance: HKMA daily interbank liquidity; 285 obs, latest 2026-12 = 54.04
 base_rate_daily: HKMA daily interbank liquidity; 285 obs, latest 2026-12 = 4.25
 usdhkd source: monthly-statistical-bulletin/er-ir/er-eeri-endperiod
-usdhkd: HKMA exchange rates; 522 obs, latest 2026-10 = 7.846
+usdhkd: HKMA exchange rates; 523 obs, latest 2026-11 = 7.831
 
 ## C&SD (via DATA.GOV.HK)
 unemployment: hk-censtatd-tablechart-210-06101 -> C&SD records freq=M3M sv=SAUR svDesc='(%)'; 436 obs, latest 2026-10 = 3.8

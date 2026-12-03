@@ -9935,3 +9935,10 @@ retrieved,series,period,value,change
 2026-12-01,aggregate_balance,2026-11-30,56.172,revised
 2026-12-02,base_rate,2026-12-31,4.25,new
 2026-12-02,aggregate_balance,2026-12-31,54.114,new
+2026-12-03,card_chargeoff,2026-09-30,2.3525916282355794,new
+2026-12-03,loan_to_deposit,2026-09-30,52.139981889501996,revised
+2026-12-03,loan_to_deposit,2026-10-31,52.021072050079376,new
+2026-12-03,hibor_1m,2026-11-30,3.27441,new
+2026-12-03,hibor_3m,2026-11-30,3.5,new
+2026-12-03,aggregate_balance,2026-12-31,54.036,revised
+2026-12-03,usdhkd,2026-11-30,7.831,new
