@@ -9942,3 +9942,6 @@ retrieved,series,period,value,change
 2026-12-03,hibor_3m,2026-11-30,3.5,new
 2026-12-03,aggregate_balance,2026-12-31,54.036,revised
 2026-12-03,usdhkd,2026-11-30,7.831,new
+2026-12-05,rental_yield,2026-10-31,2.9,new
+2026-12-05,rental_yield_class_a,2026-10-31,3.6,new
+2026-12-05,rental_yield_class_e,2026-10-31,2.4,new

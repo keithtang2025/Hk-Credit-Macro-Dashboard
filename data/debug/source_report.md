@@ -32,12 +32,12 @@ gdp_yoy: hk-censtatd-tablechart-310-31001 -> C&SD records freq=Q sv=CON svDesc='
 home_price_index: Private Domestic - Price Indices by Class (Territory-wide) - Monthly (from 1993) -> column 'All Classes' with periods by row; 406 obs, latest 2026-10 = 319.0
 
 ## RVD rental yields (via DATA.GOV.HK)
-rental_yield: Private Domestic - Property Market Yields - Monthly (from 1999) -> average of classes A, B, C, D, E; 333 obs, latest 2026-09 = 2.86%
-  class A: latest 2026-09 = 3.50%
-  class B: latest 2026-09 = 3.10%
-  class C: latest 2026-09 = 2.80%
-  class D: latest 2026-09 = 2.60%
-  class E: latest 2026-09 = 2.30%
+rental_yield: Private Domestic - Property Market Yields - Monthly (from 1999) -> average of classes A, B, C, D, E; 334 obs, latest 2026-10 = 2.90%
+  class A: latest 2026-10 = 3.60%
+  class B: latest 2026-10 = 3.10%
+  class C: latest 2026-10 = 2.80%
+  class D: latest 2026-10 = 2.60%
+  class E: latest 2026-10 = 2.40%
 
 ## Official Receiver's Office (via DATA.GOV.HK)
 winding_up_petitions: Statistics on Compulsory Winding-up and Bankruptcy (English) -> column 'Compulsory Winding-up Petitions presented' with periods by row; 345 obs, latest 2026-09 = 97
