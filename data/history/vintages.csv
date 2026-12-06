@@ -9945,3 +9945,7 @@ retrieved,series,period,value,change
 2026-12-05,rental_yield,2026-10-31,2.9,new
 2026-12-05,rental_yield_class_a,2026-10-31,3.6,new
 2026-12-05,rental_yield_class_e,2026-10-31,2.4,new
+2026-12-07,winding_up_petitions,2026-10-31,74.0,new
+2026-12-07,winding_up_petitions_12m,2026-10-31,1020.0,new
+2026-12-07,bankruptcy_petitions,2026-10-31,784.0,new
+2026-12-07,bankruptcy_petitions_12m,2026-10-31,9518.0,new

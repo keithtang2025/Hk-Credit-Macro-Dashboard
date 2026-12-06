@@ -40,8 +40,8 @@ rental_yield: Private Domestic - Property Market Yields - Monthly (from 1999) ->
   class E: latest 2026-10 = 2.40%
 
 ## Official Receiver's Office (via DATA.GOV.HK)
-winding_up_petitions: Statistics on Compulsory Winding-up and Bankruptcy (English) -> column 'Compulsory Winding-up Petitions presented' with periods by row; 345 obs, latest 2026-09 = 97
-bankruptcy_petitions: Statistics on Compulsory Winding-up and Bankruptcy (English) -> column 'Bankruptcy Petitions presented' with periods by row; 345 obs, latest 2026-09 = 834
+winding_up_petitions: Statistics on Compulsory Winding-up and Bankruptcy (English) -> column 'Compulsory Winding-up Petitions presented' with periods by row; 346 obs, latest 2026-10 = 74
+bankruptcy_petitions: Statistics on Compulsory Winding-up and Bankruptcy (English) -> column 'Bankruptcy Petitions presented' with periods by row; 346 obs, latest 2026-10 = 784
 
 ## Hang Seng Indexes (dividend yield, P/E)
 page model: 0 data-looking links: 
