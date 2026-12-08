@@ -7,11 +7,11 @@ loan_growth_hk: HKMA banking statistics; 2 obs, latest 2026-10 = 7.82
 classified_loans: HKMA banking statistics; 5 obs, latest 2026-09 = 1.865
 loan_to_deposit: HKMA banking statistics; 14 obs, latest 2026-10 = 52.02
 card_chargeoff check: computed 2.35 vs published 2.35 for 2026-09
-loan_growth: HKMA monthly statistical bulletin, banking tables (full history); 82 obs, latest 2026-09 = 8.409
-loan_growth_hk: HKMA monthly statistical bulletin, banking tables (full history); 82 obs, latest 2026-09 = 6.186
+loan_growth: HKMA monthly statistical bulletin, banking tables (full history); 83 obs, latest 2026-10 = 9.294
+loan_growth_hk: HKMA monthly statistical bulletin, banking tables (full history); 83 obs, latest 2026-10 = 6.402
 classified_loans: HKMA monthly statistical bulletin, banking tables (full history); 44 obs, latest 2026-09 = 1.865
 card_chargeoff: HKMA monthly statistical bulletin, banking tables (full history); 99 obs, latest 2026-09 = 2.353
-mortgage_delinquency: HKMA residential mortgage survey; 118 obs, latest 2026-09 = 0.11
+mortgage_delinquency: HKMA residential mortgage survey; 119 obs, latest 2026-10 = 0.1
 hibor_1m: HKMA HIBOR fixings; 365 obs, latest 2026-11 = 3.274
 hibor_3m: HKMA HIBOR fixings; 365 obs, latest 2026-11 = 3.5
 base_rate: HKMA base rate; 414 obs, latest 2026-11 = 4.25
@@ -45,7 +45,7 @@ bankruptcy_petitions: Statistics on Compulsory Winding-up and Bankruptcy (Englis
 
 ## Hang Seng Indexes (dividend yield, P/E)
 page model: 0 data-looking links: 
-factsheet text near 'yield' / 'P/E':  +1.93 -6.53 *Annualised INDEX FUNDAMENTALS Annual Volatility*(%)Index Dividend Yield (%) PE Ratio (Times) 1 - Yr 3 - Yr 5 - Yr HSI 3.14 13.04 18.29 23.03 24.78 *Annual Volatility was calculated based on d
+factsheet text near 'yield' / 'P/E': 1 +3.2 -7.97 *Annualised INDEX FUNDAMENTALS Annual Volatility*(%)Index Dividend Yield (%) PE Ratio (Times) 1 - Yr 3 - Yr 5 - Yr HSI 3.19 12.82 18.62 22.96 24.87 *Annual Volatility was calculated based on d
 note: page model: LookupError: no HSI figures via page model; tried 
 note: performance feed: HTTPError: 404 Client Error: Not Found for url: https://www.hsi.com.hk/data/eng/rt/index-series/hsi/performance.do
-hsi_dividend_yield: HSI factsheet PDF; as of 2026-10-30 = 3.14%, P/E 13.04
+hsi_dividend_yield: HSI factsheet PDF; as of 2026-11-30 = 3.19%, P/E 12.82

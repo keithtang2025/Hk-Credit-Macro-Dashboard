@@ -9949,3 +9949,8 @@ retrieved,series,period,value,change
 2026-12-07,winding_up_petitions_12m,2026-10-31,1020.0,new
 2026-12-07,bankruptcy_petitions,2026-10-31,784.0,new
 2026-12-07,bankruptcy_petitions_12m,2026-10-31,9518.0,new
+2026-12-09,loan_growth,2026-10-31,9.294449892559875,new
+2026-12-09,loan_growth_hk,2026-10-31,6.401817016649569,new
+2026-12-09,mortgage_delinquency,2026-10-31,0.1,new
+2026-12-09,hsi_dividend_yield,2026-11-30,3.19,new
+2026-12-09,hsi_pe,2026-11-30,12.82,new
