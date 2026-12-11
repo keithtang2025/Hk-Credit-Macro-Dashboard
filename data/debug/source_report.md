@@ -16,7 +16,7 @@ hibor_1m: HKMA HIBOR fixings; 365 obs, latest 2026-11 = 3.274
 hibor_3m: HKMA HIBOR fixings; 365 obs, latest 2026-11 = 3.5
 base_rate: HKMA base rate; 414 obs, latest 2026-11 = 4.25
 aggregate_balance: HKMA daily interbank liquidity; 285 obs, latest 2026-12 = 54.06
-base_rate_daily: HKMA daily interbank liquidity; 285 obs, latest 2026-12 = 4.25
+base_rate_daily: HKMA daily interbank liquidity; 285 obs, latest 2026-12 = 4.5
 usdhkd source: monthly-statistical-bulletin/er-ir/er-eeri-endperiod
 usdhkd: HKMA exchange rates; 523 obs, latest 2026-11 = 7.831
 
