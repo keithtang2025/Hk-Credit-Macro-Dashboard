@@ -15,7 +15,7 @@ mortgage_delinquency: HKMA residential mortgage survey; 119 obs, latest 2026-10 
 hibor_1m: HKMA HIBOR fixings; 365 obs, latest 2026-11 = 3.274
 hibor_3m: HKMA HIBOR fixings; 365 obs, latest 2026-11 = 3.5
 base_rate: HKMA base rate; 414 obs, latest 2026-11 = 4.25
-aggregate_balance: HKMA daily interbank liquidity; 284 obs, latest 2026-12 = 55.65
+aggregate_balance: HKMA daily interbank liquidity; 284 obs, latest 2026-12 = 54.11
 base_rate_daily: HKMA daily interbank liquidity; 284 obs, latest 2026-12 = 4.5
 usdhkd source: monthly-statistical-bulletin/er-ir/er-eeri-endperiod
 usdhkd: HKMA exchange rates; 523 obs, latest 2026-11 = 7.831
@@ -23,8 +23,8 @@ usdhkd: HKMA exchange rates; 523 obs, latest 2026-11 = 7.831
 ## C&SD (via DATA.GOV.HK)
 unemployment: hk-censtatd-tablechart-210-06101 -> C&SD records freq=M3M sv=SAUR svDesc='(%)'; 437 obs, latest 2026-11 = 3.8
   (all series in hk-censtatd-tablechart-210-06101: M3M/EM/No. ('000) (437 obs, last 2026-11 = 3654); M3M/LF/No. ('000) (437 obs, last 2026-11 = 3800); M3M/LF/Year-on-year % change (406 obs, last 2026-11 = -0.3); M3M/LFPR/(%) (437 obs, last 2026-11 = 56.4); M3M/SAUR/(%) (437 obs, last 2026-11 = 3.8); M3M/UDE/No. ('000) (437 obs, last 2026-11 = 72.4); M3M/UDR/(%) (437 obs, last 2026-11 = 1.9); M3M/UE/No. ('000) (437 obs, last 2026-11 = 145.9); M3M/UR/(%) (437 obs, last 2026-11 = 3.8))
-cpi_yoy: hk-censtatd-tablechart-510-60001 -> C&SD records freq=M sv=CC_CM_1920 svDesc='Year-on-year % change'; 541 obs, latest 2026-10 = 2.2
-  (all series in hk-censtatd-tablechart-510-60001: M/A_CM_1920/Index (628 obs, last 2026-10 = 114.4); M/A_CM_1920/Month-to-month % change (627 obs, last 2026-10 = 0.8); M/A_CM_1920/Year-on-year % change (616 obs, last 2026-10 = 2); M/B_CM_1920/Index (628 obs, last 2026-10 = 110.5); M/B_CM_1920/Month-to-month % change (627 obs, last 2026-10 = 0.5); M/B_CM_1920/Year-on-year % change (616 obs, last 2026-10 = 2.2); M/CC_CM_1920/Index (553 obs, last 2026-10 = 111.8); M/CC_CM_1920/Month-to-month % change (552 obs, last 2026-10 = 0.6); M/CC_CM_1920/Year-on-year % change (541 obs, last 2026-10 = 2.2); M/C_CM_1920/Index (628 obs, last 2026-10 = 110.5); M/C_CM_1920/Month-to-month % change (627 obs, last 2026-10 = 0.4); M/C_CM_1920/Year-on-year % change (616 obs, last 2026-10 = 2.3))
+cpi_yoy: hk-censtatd-tablechart-510-60001 -> C&SD records freq=M sv=CC_CM_1920 svDesc='Year-on-year % change'; 542 obs, latest 2026-11 = 2.2
+  (all series in hk-censtatd-tablechart-510-60001: M/A_CM_1920/Index (629 obs, last 2026-11 = 114.5); M/A_CM_1920/Month-to-month % change (628 obs, last 2026-11 = 0.1); M/A_CM_1920/Year-on-year % change (617 obs, last 2026-11 = 2.1); M/B_CM_1920/Index (629 obs, last 2026-11 = 110.6); M/B_CM_1920/Month-to-month % change (628 obs, last 2026-11 = 0.1); M/B_CM_1920/Year-on-year % change (617 obs, last 2026-11 = 2.3); M/CC_CM_1920/Index (554 obs, last 2026-11 = 111.9); M/CC_CM_1920/Month-to-month % change (553 obs, last 2026-11 = 0.1); M/CC_CM_1920/Year-on-year % change (542 obs, last 2026-11 = 2.2); M/C_CM_1920/Index (629 obs, last 2026-11 = 110.5); M/C_CM_1920/Month-to-month % change (628 obs, last 2026-11 = 0); M/C_CM_1920/Year-on-year % change (617 obs, last 2026-11 = 2.3))
 gdp_yoy: hk-censtatd-tablechart-310-31001 -> C&SD records freq=Q sv=CON svDesc='Year-on-year % change'; 211 obs, latest 2026-09 = 5.2
   (all series in hk-censtatd-tablechart-310-31001: Q/CON/HK$ million (215 obs, last 2026-09 = 8.763e+05); Q/CON/Year-on-year % change (211 obs, last 2026-09 = 5.2); Q/CUR/HK$ million (215 obs, last 2026-09 = 9.343e+05); Q/CUR/Year-on-year % change (211 obs, last 2026-09 = 9.2); Q/DEF/Index (Year 2024=100) (215 obs, last 2026-09 = 106.6); Q/DEF/Year-on-year % change (211 obs, last 2026-09 = 3.8); Q/SA1/Quarter-to-quarter % change (147 obs, last 2026-09 = 1.9))
 
