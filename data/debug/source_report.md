@@ -15,7 +15,7 @@ mortgage_delinquency: HKMA residential mortgage survey; 119 obs, latest 2026-10 
 hibor_1m: HKMA HIBOR fixings; 365 obs, latest 2026-11 = 3.274
 hibor_3m: HKMA HIBOR fixings; 365 obs, latest 2026-11 = 3.5
 base_rate: HKMA base rate; 414 obs, latest 2026-11 = 4.25
-aggregate_balance: HKMA daily interbank liquidity; 284 obs, latest 2026-12 = 89.52
+aggregate_balance: HKMA daily interbank liquidity; 284 obs, latest 2026-12 = 54.21
 base_rate_daily: HKMA daily interbank liquidity; 284 obs, latest 2026-12 = 4.5
 usdhkd source: monthly-statistical-bulletin/er-ir/er-eeri-endperiod
 usdhkd: HKMA exchange rates; 523 obs, latest 2026-11 = 7.831
@@ -29,7 +29,7 @@ gdp_yoy: hk-censtatd-tablechart-310-31001 -> C&SD records freq=Q sv=CON svDesc='
   (all series in hk-censtatd-tablechart-310-31001: Q/CON/HK$ million (215 obs, last 2026-09 = 8.763e+05); Q/CON/Year-on-year % change (211 obs, last 2026-09 = 5.2); Q/CUR/HK$ million (215 obs, last 2026-09 = 9.343e+05); Q/CUR/Year-on-year % change (211 obs, last 2026-09 = 9.2); Q/DEF/Index (Year 2024=100) (215 obs, last 2026-09 = 106.6); Q/DEF/Year-on-year % change (211 obs, last 2026-09 = 3.8); Q/SA1/Quarter-to-quarter % change (147 obs, last 2026-09 = 1.9))
 
 ## RVD property price index (via DATA.GOV.HK)
-home_price_index: Private Domestic - Price Indices by Class (Territory-wide) - Monthly (from 1993) -> column 'All Classes' with periods by row; 406 obs, latest 2026-10 = 319.0
+home_price_index: Private Domestic - Price Indices by Class (Territory-wide) - Monthly (from 1993) -> column 'All Classes' with periods by row; 407 obs, latest 2026-11 = 315.9
 
 ## RVD rental yields (via DATA.GOV.HK)
 rental_yield: Private Domestic - Property Market Yields - Monthly (from 1999) -> average of classes A, B, C, D, E; 334 obs, latest 2026-10 = 2.90%
